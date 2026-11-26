@@ -11,6 +11,10 @@ De API-responses zijn nog niet volledig in kaart gebracht. Daarom gebruikt conte
 Via API-verkenner in de add-on kun je de daadwerkelijke responses bekijken (onderin de pagina). Daarmee kunnen de gebruikte veldnamen verder worden gecontroleerd enzo.
 Installatie (testversie)
 
+
+
+
+
 **Installatie**
 
 Download de .xpi via de Releases-pagina.
