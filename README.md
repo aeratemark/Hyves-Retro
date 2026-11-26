@@ -11,10 +11,15 @@ De API-responses zijn nog niet volledig in kaart gebracht. Daarom gebruikt conte
 Via API-verkenner in de add-on kun je de daadwerkelijke responses bekijken (onderin de pagina). Daarmee kunnen de gebruikte veldnamen verder worden gecontroleerd enzo.
 Installatie (testversie)
 
-1. Open Firefox en ga naar about:debugging#/runtime/this-firefox.
-2. Klik op Load Temporary Add-on… en selecteer het bestand manifest.json in deze map.
-3. Open https://hyves.nl en log in. Zodra de Hyves-app haar eerste API-verzoek uitvoert, wordt de alternatieve interface geladen.
+**Installatie**
 
+Download de .xpi via de Releases-pagina.
+
+Open het bestand in Firefox en bevestig de installatie.
+
+Ga naar hyves.nl en log in. Zodra de app haar eerste API-verzoek doet, verschijnt de 2011-interface.
+
+Voor ontwikkelaars: laad manifest.json via about:debugging in Firefox
 Voortgang
 Gereed:
 
