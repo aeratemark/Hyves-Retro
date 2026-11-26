@@ -34,4 +34,6 @@ Nog te ontwikkelen:
 * Habbo Hotel  als widget (connect naar private server die hyves API als auth gebruikt)
 * Runescape als widget (connect naar private server die hyves API als auth gebruikt)
 * Makkelijkere manier om flash games als widgets te hebben
-* Andere  potentiële widgets die cool zijn maar waar mijn hoofd te poep voor is om ze te bedenken 
+* Andere  potentiële widgets die cool zijn maar waar mijn hoofd te poep voor is om ze te bedenken
+
+Dit is meuk waar ik zelf aan was begonnen, een week of 2 werk in had gestopt, en vervolgens Claude begon te bestaan die het vervolgens in 1 minuut heeft afgemaakt. Vrij pijnlijk en deprimerend. Maar goed, zo gaat dat blijkbaar in het leven.
